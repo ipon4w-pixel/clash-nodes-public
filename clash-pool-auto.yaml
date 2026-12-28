@@ -26,176 +26,221 @@ dns:
     ipcidr:
       - 240.0.0.0/4
 proxies:
-  - name: ⚡ 🇭🇰 VLESS-01
+  - name: ⚡ 🌐 VLESS-01
     type: vless
-    server: hk-2.fzvip1.com
-    port: 24131
-    uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-      short-id: '88112784'
-    servername: www.lamer.com.hk
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    packet-encoding: xudp
-  - name: ⚡ 🇭🇰 VLESS-02
-    type: vless
-    server: hk-2.fzvip1.com
-    port: 24131
-    uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-      short-id: '88112784'
-    servername: www.lamer.com.hk
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-  - name: ⚡ 🇩🇪 VLESS-03
-    type: vless
-    server: de2.lalibobi.online
+    server: 2.27.130.64
     port: 443
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-      short-id: 569eb4ca6edbd45f
-    tls: true
-    udp: true
-    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-    packet-encoding: xudp
-    servername: rheinmode.rtxownerez.com
-  - name: ⚡ 🇸🇪 VLESS-04
-    type: vless
-    server: 153.56.231.178
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-    servername: 6d0d3ct.se5.h1clayd.shop
-    client-fingerprint: random
-  - name: ⚡ 🇯🇵 VLESS-05
-    type: vless
-    server: 103.204.174.80
-    port: 443
-    uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
-      short-id: 9b1813e63f474741
-    servername: gateway.icloud.com
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-    packet-encoding: xudp
-  - name: ⚡ 🇭🇰 VLESS-06
-    type: vless
-    server: hk-2.fzvip1.com
-    port: 24131
-    uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-      short-id: '88112784'
-    servername: www.lamer.com.hk
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    packet-encoding: none
-  - name: ⚡ 🇩🇪 VLESS-07
-    type: vless
-    server: de2.lalibobi.online
-    port: 443
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-      short-id: 569eb4ca6edbd45f
-    servername: rheinmode.rtxownerez.com
-    tls: true
-    udp: true
-    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  - name: ⚡ 🇩🇪 VLESS-08
-    type: vless
-    server: de2.lalibobi.online
-    port: 443
-    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-      short-id: 569eb4ca6edbd45f
-    servername: rheinmode.rtxownerez.com
-    client-fingerprint: firefox
-    flow: xtls-rprx-vision
-  - name: ⚡ 🇯🇵 VLESS-09
-    type: vless
-    server: 103.204.174.80
-    port: 443
-    uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
-    flow: xtls-rprx-vision
-    tls: true
-    servername: gateway.icloud.com
-    reality-opts:
-      public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
-      short-id: 9b1813e63f474741
-    client-fingerprint: firefox
-  - name: ⚡ 🇯🇵 VLESS-10
-    type: vless
-    server: 103.204.174.80
-    port: 443
-    client-fingerprint: firefox
+    uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
     encryption: none
     flow: xtls-rprx-vision
-    reality-opts:
-      public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
-      short-id: 9b1813e63f474741
     tls: true
-    udp: true
-    uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
-    packet-encoding: xudp
-    servername: gateway.icloud.com
-  - name: ⚡ 🇩🇪 SS-11
-    type: ss
-    server: 34.241.106.94
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=
-    udp: true
-  - name: ⚡ 🇩🇪 SS-12
-    type: ss
-    server: 108.130.116.227
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=
-    udp: true
-  - name: ⚡ 🇺🇸 VLESS-13
+    servername: kz.pink-service.ru
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+      short-id: 86b80f1e713a33ad
+  - name: ⚡ 🌐 VLESS-02
     type: vless
-    server: 121.127.34.133
+    server: 2.27.130.64
     port: 443
-    uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+    uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+    udp: true
     tls: true
     flow: xtls-rprx-vision
+    servername: kz.pink-service.ru
     reality-opts:
-      public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
-      short-id: 1008dc7c
-    servername: addons.mozilla.org
-    client-fingerprint: firefox
+      public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+      short-id: 86b80f1e713a33ad
+    client-fingerprint: chrome
+  - name: ⚡ 🇩🇪 VMESS-03
+    type: vmess
+    server: 82.153.62.171
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
     udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - name: ⚡ 🇩🇪 VMESS-04
+    type: vmess
+    server: 82.153.62.171
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+    udp: true
+  - name: ⚡ 🇩🇪 VLESS-05
+    type: vless
+    server: de2.lalibobi.online
+    port: 443
+    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+    tls: true
+    udp: true
+    sni: rheinmode.rtxownerez.com
+    servername: rheinmode.rtxownerez.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+      short-id: 569eb4ca6edbd45f
+  - name: ⚡ 🇩🇪 VMESS-06
+    type: vmess
+    server: 64.204.147.134
+    port: 1270
+    alterId: 0
+    cipher: auto
+    skip-cert-verify: false
+    tls: true
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  - name: ⚡ 🌐 VLESS-07
+    type: vless
+    server: 195.20.19.203
+    port: 443
+    udp: true
+    uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
+    flow: xtls-rprx-vision
+    tls: true
+    reality-opts:
+      public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
+      short-id: 5b98ad2859b5669b
+    client-fingerprint: chrome
+    servername: www.ubuntu.com
+  - name: ⚡ 🇫🇷 ANYTLS-08
+    type: anytls
+    server: ip5.934618.xyz
+    port: 55001
+    password: dongtaiwang.com
+    udp: true
+    sni: ip5.934618.xyz
+  - name: ⚡ 🇸🇬 HY2-09
+    type: hysteria2
+    server: 168.138.161.153
+    port: 16435
+    password: dca14e9f-0501-4b65-b740-b801c09fd80c
+    sni: zaobasg.890718.xyz
+  - name: ⚡ 🇳🇱 VLESS-10
+    type: vless
+    server: 129.101.124.132
+    port: 443
+    uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
+    udp: true
+    tls: true
+    flow: xtls-rprx-vision
+    servername: pro.fizdoc.ru
+    reality-opts:
+      public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+      short-id: a1b2c3d4e5f6
+    client-fingerprint: chrome
+  - name: ⚡ 🇩🇪 VMESS-11
+    type: vmess
+    server: 64.204.147.233
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - name: ⚡ 🇩🇪 VLESS-12
+    type: vless
+    server: de2.lalibobi.online
+    port: 443
+    client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+      short-id: 569eb4ca6edbd45f
+    tls: true
+    udp: true
+    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+    packet-encoding: xudp
+    servername: rheinmode.rtxownerez.com
+  - name: ⚡ 🇩🇪 VLESS-13
+    type: vless
+    server: de2.lalibobi.online
+    port: 443
+    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+      short-id: 569eb4ca6edbd45f
+    servername: rheinmode.rtxownerez.com
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+  - name: ⚡ 🌐 VLESS-14
+    type: vless
+    server: 2.27.130.64
+    port: 443
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+      short-id: 86b80f1e713a33ad
+    servername: kz.pink-service.ru
+    tls: true
+    uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  - name: ⚡ 🇸🇬 HY2-15
+    type: hysteria2
+    server: 168.138.161.153
+    port: 16435
+    udp: true
+    password: dca14e9f-0501-4b65-b740-b801c09fd80c
+    sni: zaobasg.890718.xyz
+  - name: ⚡ 🇩🇪 VMESS-16
+    type: vmess
+    server: 64.204.147.134
+    port: 1270
+    alterId: 0
+    cipher: auto
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - name: ⚡ 🇩🇪 VMESS-17
+    type: vmess
+    server: 64.204.147.134
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    sni: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
 proxy-groups:
   - name: ♻️ 自动选择
     type: url-test
     proxies:
-      - ⚡ 🇭🇰 VLESS-01
-      - ⚡ 🇩🇪 VLESS-03
-      - ⚡ 🇯🇵 VLESS-05
+      - ⚡ 🌐 VLESS-01
+      - ⚡ 🌐 VLESS-02
+      - ⚡ 🇩🇪 VMESS-03
+      - ⚡ 🇩🇪 VMESS-04
+      - ⚡ 🇩🇪 VLESS-05
+      - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🇫🇷 ANYTLS-08
+      - ⚡ 🇳🇱 VLESS-10
+      - ⚡ 🇩🇪 VMESS-11
+      - ⚡ 🇩🇪 VLESS-12
+      - ⚡ 🇩🇪 VLESS-13
+      - ⚡ 🌐 VLESS-14
     url: https://www.gstatic.com/generate_204
-    interval: 120
+    interval: 60
     tolerance: 50
     lazy: false
   - name: 🛟 兜底直连
@@ -206,31 +251,34 @@ proxy-groups:
   - name: 🇩🇪 节点
     type: url-test
     proxies:
-      - ⚡ 🇩🇪 VLESS-03
-      - ⚡ 🇩🇪 VLESS-07
-      - ⚡ 🇩🇪 VLESS-08
-      - ⚡ 🇩🇪 SS-11
-      - ⚡ 🇩🇪 SS-12
+      - ⚡ 🇩🇪 VMESS-03
+      - ⚡ 🇩🇪 VMESS-04
+      - ⚡ 🇩🇪 VLESS-05
+      - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🇩🇪 VMESS-11
+      - ⚡ 🇩🇪 VLESS-12
+      - ⚡ 🇩🇪 VLESS-13
+      - ⚡ 🇩🇪 VMESS-16
+      - ⚡ 🇩🇪 VMESS-17
     url: https://www.gstatic.com/generate_204
     interval: 180
     tolerance: 50
     lazy: false
-  - name: 🇭🇰 节点
+  - name: 🌐 节点
     type: url-test
     proxies:
-      - ⚡ 🇭🇰 VLESS-01
-      - ⚡ 🇭🇰 VLESS-02
-      - ⚡ 🇭🇰 VLESS-06
+      - ⚡ 🌐 VLESS-01
+      - ⚡ 🌐 VLESS-02
+      - ⚡ 🌐 VLESS-14
     url: https://www.gstatic.com/generate_204
     interval: 180
     tolerance: 50
     lazy: false
-  - name: 🇯🇵 节点
+  - name: 🇸🇬 节点
     type: url-test
     proxies:
-      - ⚡ 🇯🇵 VLESS-05
-      - ⚡ 🇯🇵 VLESS-09
-      - ⚡ 🇯🇵 VLESS-10
+      - ⚡ 🇸🇬 HY2-09
+      - ⚡ 🇸🇬 HY2-15
     url: https://www.gstatic.com/generate_204
     interval: 180
     tolerance: 50
@@ -238,27 +286,31 @@ proxy-groups:
   - name: ☑️ 手动切换
     type: select
     proxies:
-      - ⚡ 🇭🇰 VLESS-01
-      - ⚡ 🇭🇰 VLESS-02
-      - ⚡ 🇩🇪 VLESS-03
-      - ⚡ 🇸🇪 VLESS-04
-      - ⚡ 🇯🇵 VLESS-05
-      - ⚡ 🇭🇰 VLESS-06
-      - ⚡ 🇩🇪 VLESS-07
-      - ⚡ 🇩🇪 VLESS-08
-      - ⚡ 🇯🇵 VLESS-09
-      - ⚡ 🇯🇵 VLESS-10
-      - ⚡ 🇩🇪 SS-11
-      - ⚡ 🇩🇪 SS-12
-      - ⚡ 🇺🇸 VLESS-13
+      - ⚡ 🌐 VLESS-01
+      - ⚡ 🌐 VLESS-02
+      - ⚡ 🇩🇪 VMESS-03
+      - ⚡ 🇩🇪 VMESS-04
+      - ⚡ 🇩🇪 VLESS-05
+      - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🌐 VLESS-07
+      - ⚡ 🇫🇷 ANYTLS-08
+      - ⚡ 🇸🇬 HY2-09
+      - ⚡ 🇳🇱 VLESS-10
+      - ⚡ 🇩🇪 VMESS-11
+      - ⚡ 🇩🇪 VLESS-12
+      - ⚡ 🇩🇪 VLESS-13
+      - ⚡ 🌐 VLESS-14
+      - ⚡ 🇸🇬 HY2-15
+      - ⚡ 🇩🇪 VMESS-16
+      - ⚡ 🇩🇪 VMESS-17
   - name: 🚀 节点选择
     type: select
     proxies:
       - 🛟 兜底直连
       - ♻️ 自动选择
       - 🇩🇪 节点
-      - 🇭🇰 节点
-      - 🇯🇵 节点
+      - 🌐 节点
+      - 🇸🇬 节点
       - ☑️ 手动切换
   - name: 🤖 OpenAi
     type: select
