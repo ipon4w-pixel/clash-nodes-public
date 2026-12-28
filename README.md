@@ -2,8 +2,8 @@
 
 This repository has two kinds of files:
 
-- `clash-pool-auto.yaml` / `clash-pool-lite.yaml`: sanitized public config, no private rules or custom hidden targets.
-- `aaa.age`: **age-encrypted full personal config** (contains all free public nodes and custom routing rules). It is safe to host publicly because only the holder of the matching age secret key can decrypt it.
+- `clash-pool-auto.yaml` / `clash-pool-lite.yaml`: sanitized public config (no private rules or custom hidden targets).
+- `aaa.age`: **age-encrypted full personal config** (17 free public nodes and custom routing rules). It is safe to host publicly because only the holder of the matching age secret key can decrypt it.
 
 ## Encrypted personal subscription (CMFA)
 
