@@ -224,7 +224,69 @@ proxies:
     skip-cert-verify: false
     client-fingerprint: chrome
 proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - ⚡ 外网测速
+      - ⚡ 🌐 VLESS-01
+      - ⚡ 🌐 VLESS-02
+      - ⚡ 🇩🇪 VMESS-03
+      - ⚡ 🇩🇪 VMESS-04
+      - ⚡ 🇩🇪 VLESS-05
+      - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🌐 VLESS-07
+      - ⚡ 🇫🇷 ANYTLS-08
+      - ⚡ 🇸🇬 HY2-09
+      - ⚡ 🇳🇱 VLESS-10
+      - ⚡ 🇩🇪 VMESS-11
+      - ⚡ 🇩🇪 VLESS-12
+      - ⚡ 🇩🇪 VLESS-13
+      - ⚡ 🌐 VLESS-14
+      - ⚡ 🇸🇬 HY2-15
+      - ⚡ 🇩🇪 VMESS-16
+      - ⚡ 🇩🇪 VMESS-17
+  - name: ☑️ 手动切换
+    type: select
+    proxies:
+      - ⚡ 🌐 VLESS-01
+      - ⚡ 🌐 VLESS-02
+      - ⚡ 🇩🇪 VMESS-03
+      - ⚡ 🇩🇪 VMESS-04
+      - ⚡ 🇩🇪 VLESS-05
+      - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🌐 VLESS-07
+      - ⚡ 🇫🇷 ANYTLS-08
+      - ⚡ 🇸🇬 HY2-09
+      - ⚡ 🇳🇱 VLESS-10
+      - ⚡ 🇩🇪 VMESS-11
+      - ⚡ 🇩🇪 VLESS-12
+      - ⚡ 🇩🇪 VLESS-13
+      - ⚡ 🌐 VLESS-14
+      - ⚡ 🇸🇬 HY2-15
+      - ⚡ 🇩🇪 VMESS-16
+      - ⚡ 🇩🇪 VMESS-17
   - name: ♻️ 自动选择
+    type: select
+    proxies:
+      - ⚡ 外网测速
+      - ⚡ 🌐 VLESS-01
+      - ⚡ 🌐 VLESS-02
+      - ⚡ 🇩🇪 VMESS-03
+      - ⚡ 🇩🇪 VMESS-04
+      - ⚡ 🇩🇪 VLESS-05
+      - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🌐 VLESS-07
+      - ⚡ 🇫🇷 ANYTLS-08
+      - ⚡ 🇸🇬 HY2-09
+      - ⚡ 🇳🇱 VLESS-10
+      - ⚡ 🇩🇪 VMESS-11
+      - ⚡ 🇩🇪 VLESS-12
+      - ⚡ 🇩🇪 VLESS-13
+      - ⚡ 🌐 VLESS-14
+      - ⚡ 🇸🇬 HY2-15
+      - ⚡ 🇩🇪 VMESS-16
+      - ⚡ 🇩🇪 VMESS-17
+  - name: ⚡ 外网测速
     type: url-test
     proxies:
       - ⚡ 🌐 VLESS-01
@@ -233,12 +295,17 @@ proxy-groups:
       - ⚡ 🇩🇪 VMESS-04
       - ⚡ 🇩🇪 VLESS-05
       - ⚡ 🇩🇪 VMESS-06
+      - ⚡ 🌐 VLESS-07
       - ⚡ 🇫🇷 ANYTLS-08
+      - ⚡ 🇸🇬 HY2-09
       - ⚡ 🇳🇱 VLESS-10
       - ⚡ 🇩🇪 VMESS-11
       - ⚡ 🇩🇪 VLESS-12
       - ⚡ 🇩🇪 VLESS-13
       - ⚡ 🌐 VLESS-14
+      - ⚡ 🇸🇬 HY2-15
+      - ⚡ 🇩🇪 VMESS-16
+      - ⚡ 🇩🇪 VMESS-17
     url: https://www.gstatic.com/generate_204
     interval: 60
     tolerance: 50
@@ -246,7 +313,7 @@ proxy-groups:
   - name: 🛟 兜底直连
     type: select
     proxies:
-      - ♻️ 自动选择
+      - ⚡ 外网测速
       - DIRECT
   - name: 🇩🇪 节点
     type: url-test
@@ -283,35 +350,6 @@ proxy-groups:
     interval: 180
     tolerance: 50
     lazy: false
-  - name: ☑️ 手动切换
-    type: select
-    proxies:
-      - ⚡ 🌐 VLESS-01
-      - ⚡ 🌐 VLESS-02
-      - ⚡ 🇩🇪 VMESS-03
-      - ⚡ 🇩🇪 VMESS-04
-      - ⚡ 🇩🇪 VLESS-05
-      - ⚡ 🇩🇪 VMESS-06
-      - ⚡ 🌐 VLESS-07
-      - ⚡ 🇫🇷 ANYTLS-08
-      - ⚡ 🇸🇬 HY2-09
-      - ⚡ 🇳🇱 VLESS-10
-      - ⚡ 🇩🇪 VMESS-11
-      - ⚡ 🇩🇪 VLESS-12
-      - ⚡ 🇩🇪 VLESS-13
-      - ⚡ 🌐 VLESS-14
-      - ⚡ 🇸🇬 HY2-15
-      - ⚡ 🇩🇪 VMESS-16
-      - ⚡ 🇩🇪 VMESS-17
-  - name: 🚀 节点选择
-    type: select
-    proxies:
-      - 🛟 兜底直连
-      - ♻️ 自动选择
-      - 🇩🇪 节点
-      - 🌐 节点
-      - 🇸🇬 节点
-      - ☑️ 手动切换
   - name: 🤖 OpenAi
     type: select
     proxies:
